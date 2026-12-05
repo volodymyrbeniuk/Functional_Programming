@@ -1,30 +1,15 @@
 # Лабораторна робота №7
 
-**Варіант 2**
-
-Тема: functools та operator
-
-## Встановлення залежностей
-
-```bash
-python -m pip install -r requirements.txt
-```
+**Варіант 2** — `functools` та `operator`.
 
 ## Запуск
 
-Потрібен Python 3.12+. З кореня репозиторію запустіть:
-
 ```bash
-python Lab_07/main.py
+python3 Lab_07/main.py
 ```
 
-## Перевірки
+`main.py` викликає `app.run()` без аргументів.
 
-```bash
-python -m pytest Lab_07/tests -q
-python -m black --check Lab_07
-python -m ruff check Lab_07
-python -m mypy Lab_07
-```
+## Структура
 
-Детальний звіт: [report.md](report.md).
+`main.py` — точка входу; `app.py` — демонстрація; `core.py` — функції; `tests/test_core.py` — тести; `report/` — звіт.
