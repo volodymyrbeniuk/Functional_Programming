@@ -1,6 +1,6 @@
 """Точка входу лабораторної роботи №6, варіант 2."""
 
-from lab import main as run
+from app import run
 
 
 def main() -> None:
