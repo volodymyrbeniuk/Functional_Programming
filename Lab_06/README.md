@@ -4,12 +4,6 @@
 
 Тема: Замикання та декоратори
 
-## Встановлення залежностей
-
-```bash
-python -m pip install -r requirements.txt
-```
-
 ## Запуск
 
 Потрібен Python 3.12+. З кореня репозиторію запустіть:
@@ -21,7 +15,7 @@ python Lab_06/main.py
 ## Перевірки
 
 ```bash
-python -m pytest Lab_06/tests -q
+python -m pytest Lab_06 -q
 python -m black --check Lab_06
 python -m ruff check Lab_06
 python -m mypy Lab_06
